@@ -39,7 +39,7 @@
 * 所持編集画面 get /products/:id/edit, post /products/:id/update, delete /products/:id
 * 売上一覧 get /profits/
 * 検索画面 get /cards/
-　* 登録フォーム post /products/create, post /wishlists/create
+  * 登録フォーム post /products/create, post /wishlists/create
 * ウィッシュリスト get /wishlists/
   * (数量変更簡易フォーム)
   * (簡易検索・追加フォーム)
